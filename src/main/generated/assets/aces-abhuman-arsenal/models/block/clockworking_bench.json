@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "aces-abhuman-arsenal:block/clockworking_bench_top",
+    "bottom": "aces-abhuman-arsenal:block/clockworking_bench_bottom",
+    "side": "aces-abhuman-arsenal:block/clockworking_bench_side"
+  }
+}
