@@ -9,6 +9,7 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
 import net.theacej.abhumanarsenal.AcesAbhumanArsenal;
 import net.theacej.abhumanarsenal.Item.Moditems;
+import net.theacej.abhumanarsenal.block.ModBlocks;
 
 public class CreativeModeTabs {
     public static final CreativeModeTab FAUSTEEL_ITEM_TAB = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
@@ -25,10 +26,10 @@ public class CreativeModeTabs {
 
     public static final CreativeModeTab FAUSTEEL_BLOCKS_TAB = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
                 Identifier.fromNamespaceAndPath(AcesAbhumanArsenal.MOD_ID,"fausteel_blocks"),
-                FabricCreativeModeTab.builder().icon(() -> new ItemStack(Moditems.spawner_scrap))
+                FabricCreativeModeTab.builder().icon(() -> new ItemStack(ModBlocks.CLOCKWORKING_BENCH))
                         .title(Component.translatable("creativeModeTab.acesabhumanarsenal.fausteel_blocks"))
                         .displayItems((parameters, output) -> {
-                            output.accept(Moditems.spawner_scrap);
+                            output.accept(ModBlocks.CLOCKWORKING_BENCH);
 
                         }).build());
 

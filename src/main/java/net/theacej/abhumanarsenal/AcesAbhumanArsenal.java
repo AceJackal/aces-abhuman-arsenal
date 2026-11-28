@@ -4,6 +4,7 @@ import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
 import net.theacej.abhumanarsenal.Item.Moditems;
+import net.theacej.abhumanarsenal.block.ModBlocks;
 import net.theacej.abhumanarsenal.creativemodetab.CreativeModeTabs;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -16,6 +17,8 @@ public class AcesAbhumanArsenal implements ModInitializer {
 	public void onInitialize() {
 		CreativeModeTabs.registerCreativeModeTabs();
 		Moditems.registerModItems();
+		ModBlocks.registerModBlocks();
+
 	}
 
 }
