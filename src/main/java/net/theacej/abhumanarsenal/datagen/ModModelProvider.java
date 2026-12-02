@@ -21,10 +21,13 @@ public class ModModelProvider extends FabricModelProvider {
 
     @Override
     public void generateItemModels(ItemModelGenerators itemModelGenerators) {
+        //Artificer's Items
         itemModelGenerators.generateFlatItem(Moditems.spawner_scrap, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(Moditems.fausteel_nugget, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(Moditems.fausteel_ingot, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(Moditems.fausteel_blade, ModelTemplates.FLAT_ITEM);
+        //Occultist's Items
+        itemModelGenerators.generateFlatItem(Moditems.ravaged_flesh, ModelTemplates.FLAT_ITEM);
 
     }
 }

@@ -32,6 +32,15 @@ public class CreativeModeTabs {
                             output.accept(ModBlocks.CLOCKWORKING_BENCH);
 
                         }).build());
+    public static final CreativeModeTab OCCULTIST_ITEM_TAB = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
+            Identifier.fromNamespaceAndPath(AcesAbhumanArsenal.MOD_ID,"occultist_items"),
+            FabricCreativeModeTab.builder().icon(() -> new ItemStack(Moditems.ravaged_flesh))
+                    .title(Component.translatable("creativeModeTab.acesabhumanarsenal.occultist_items"))
+                    .displayItems((parameters, output) -> {
+                        output.accept(Moditems.ravaged_flesh);
+
+                    }).build());
+
 
     public static void registerCreativeModeTabs() {
         AcesAbhumanArsenal.LOGGER.info("Registering Creative Mode Tabs for" + AcesAbhumanArsenal.MOD_ID);

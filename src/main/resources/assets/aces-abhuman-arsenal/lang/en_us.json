@@ -4,6 +4,8 @@
   "item.aces-abhuman-arsenal.fausteel_ingot": "Fausteel Ingot",
   "item.aces-abhuman-arsenal.fausteel_blade": "Fausteel Blade",
   "block.aces-abhuman-arsenal.clockworking_bench": "Clockworking Bench",
+  "item.aces-abhuman-arsenal.ravaged_flesh": "Ravaged Flesh",
+
 
 
 
@@ -11,5 +13,7 @@
 
 
   "creativeModeTab.acesabhumanarsenal.fausteel_items": "Ace's Artificer Items",
-  "creativeModeTab.acesabhumanarsenal.fausteel_blocks": "Ace's Artificer Blocks"
+  "creativeModeTab.acesabhumanarsenal.fausteel_blocks": "Ace's Artificer Blocks",
+  "creativeModeTab.acesabhumanarsenal.occultist_items": "Ace's Occultist Items",
+  "creativeModeTab.acesabhumanarsenal.occultist_blocks": "Ace's Occultist Blocks"
 }

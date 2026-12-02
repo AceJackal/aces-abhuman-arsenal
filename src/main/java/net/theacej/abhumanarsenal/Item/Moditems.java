@@ -14,11 +14,13 @@ import net.theacej.abhumanarsenal.AcesAbhumanArsenal;
 import java.util.function.Function;
 
 public class Moditems {
+    //Artificer's Items
     public static final Item spawner_scrap = registerItem("spawner_scrap", Item::new);
     public static final Item fausteel_nugget = registerItem("fausteel_nugget", Item::new);
     public static final Item fausteel_ingot = registerItem("fausteel_ingot", Item::new);
     public static final Item fausteel_blade = registerItem("fausteel_blade", Item::new);
-
+    //Occultist's Items
+    public static final Item ravaged_flesh = registerItem("ravaged_flesh", Item::new);
 
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {
@@ -31,10 +33,13 @@ public class Moditems {
         AcesAbhumanArsenal.LOGGER.info("Registering Mod Items For" + AcesAbhumanArsenal.MOD_ID);
 
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register(output -> {
+            //Artificer's Items
             output.accept(spawner_scrap);
             output.accept(fausteel_nugget);
             output.accept(fausteel_ingot);
             output.accept(fausteel_blade);
+            //Occultist's Items
+            output.accept(ravaged_flesh);
         });
     }
 }

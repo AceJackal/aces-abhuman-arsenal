@@ -19,6 +19,7 @@ public class AcesAbhumanArsenal implements ModInitializer {
 		Moditems.registerModItems();
 		ModBlocks.registerModBlocks();
 
+
 	}
 
 }
